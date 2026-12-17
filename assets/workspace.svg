@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520">
+<style>.s{animation:s 3s ease-in-out infinite}.s2{animation-delay:-1.5s}@keyframes s{0%{opacity:0;transform:translateY(8px)}50%{opacity:1}100%{opacity:0;transform:translateY(-10px)}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="1200" height="520" fill="#e9f0ff"/>
+<circle cx="610" cy="230" r="250" fill="#d6e4ff"/>
+<!-- planning board -->
+<rect x="90" y="70" width="270" height="180" rx="12" fill="#fff"/>
+<g fill="#94a3b8"><rect x="112" y="90" width="50" height="8" rx="4"/><rect x="200" y="90" width="50" height="8" rx="4"/><rect x="288" y="90" width="44" height="8" rx="4"/></g>
+<g fill="#bfdbfe"><rect x="108" y="112" width="68" height="36" rx="6"/><rect x="108" y="156" width="68" height="36" rx="6"/><rect x="108" y="200" width="68" height="32" rx="6"/></g>
+<g fill="#60a5fa"><rect x="192" y="112" width="68" height="36" rx="6"/><rect x="192" y="156" width="68" height="36" rx="6"/></g>
+<rect x="276" y="112" width="68" height="36" rx="6" fill="#2563eb"/>
+<!-- shelf -->
+<rect x="860" y="168" width="260" height="10" rx="5" fill="#1e293b"/>
+<g><rect x="884" y="96" width="22" height="72" rx="3" fill="#2563eb"/><rect x="910" y="110" width="20" height="58" rx="3" fill="#0a1022"/><rect x="934" y="88" width="24" height="80" rx="3" fill="#60a5fa"/><rect x="962" y="104" width="20" height="64" rx="3" fill="#fff"/></g>
+<rect x="1020" y="112" width="70" height="56" rx="8" fill="#0a1022"/><circle cx="1038" cy="130" r="5" fill="#34d399"/><circle cx="1038" cy="150" r="5" fill="#60a5fa"/><rect x="1052" y="127" width="26" height="6" rx="3" fill="#334155"/><rect x="1052" y="147" width="26" height="6" rx="3" fill="#334155"/>
+<!-- desk -->
+<rect x="50" y="420" width="1100" height="18" rx="9" fill="#1e293b"/>
+<rect x="110" y="438" width="16" height="82" fill="#1e293b"/><rect x="1074" y="438" width="16" height="82" fill="#1e293b"/>
+<!-- monitor -->
+<rect x="580" y="340" width="44" height="68" fill="#94a3b8"/><rect x="532" y="404" width="140" height="16" rx="8" fill="#64748b"/>
+<rect x="402" y="104" width="400" height="256" rx="16" fill="#0a1022"/>
+<rect x="418" y="120" width="368" height="224" rx="6" fill="#111b3d"/>
+<rect x="418" y="120" width="86" height="224" fill="#0d1630"/>
+<g fill="#33467a"><rect x="432" y="140" width="52" height="8" rx="4"/><rect x="442" y="162" width="46" height="8" rx="4"/><rect x="442" y="184" width="34" height="8" rx="4"/><rect x="432" y="206" width="50" height="8" rx="4"/><rect x="442" y="228" width="40" height="8" rx="4"/></g>
+<g><rect x="524" y="140" width="66" height="9" rx="4.5" fill="#60a5fa"/><rect x="598" y="140" width="110" height="9" rx="4.5" fill="#e2e8f0"/><rect x="542" y="164" width="92" height="9" rx="4.5" fill="#7dd3fc"/><rect x="642" y="164" width="70" height="9" rx="4.5" fill="#64748b"/><rect x="560" y="188" width="54" height="9" rx="4.5" fill="#a78bfa"/><rect x="622" y="188" width="134" height="9" rx="4.5" fill="#e2e8f0"/><rect x="560" y="212" width="142" height="9" rx="4.5" fill="#34d399"/><rect x="542" y="236" width="50" height="9" rx="4.5" fill="#60a5fa"/><rect x="524" y="272" width="106" height="9" rx="4.5" fill="#a78bfa"/><rect x="542" y="296" width="170" height="9" rx="4.5" fill="#7dd3fc"/></g>
+<!-- laptop -->
+<rect x="850" y="262" width="230" height="150" rx="10" fill="#0a1022"/>
+<rect x="860" y="272" width="210" height="130" rx="4" fill="#fff"/>
+<g fill="#2563eb"><rect x="882" y="348" width="24" height="40" rx="3"/><rect x="918" y="320" width="24" height="68" rx="3"/><rect x="954" y="336" width="24" height="52" rx="3"/><rect x="990" y="300" width="24" height="88" rx="3"/></g>
+<rect x="882" y="284" width="70" height="8" rx="4" fill="#94a3b8"/>
+<path d="M826 408h278l10 12H816z" fill="#cbd5e1"/>
+<!-- keyboard, mouse, mug -->
+<rect x="384" y="406" width="132" height="14" rx="5" fill="#fff" stroke="#94a3b8" stroke-width="2"/>
+<ellipse cx="722" cy="412" rx="24" ry="9" fill="#fff" stroke="#94a3b8" stroke-width="2"/>
+<path d="M290 362h62v44a14 14 0 01-14 14h-34a14 14 0 01-14-14z" fill="#2563eb"/><path d="M352 374h6a14 14 0 010 28h-6" fill="none" stroke="#2563eb" stroke-width="8"/>
+<g fill="none" stroke="#94a3b8" stroke-width="5" stroke-linecap="round"><path class="s" d="M308 348c-10-12 10-16 0-30"/><path class="s s2" d="M334 348c-10-12 10-16 0-30"/></g>
+<!-- plant -->
+<g fill="#1d4ed8"><path d="M170 366c-6-50-40-66-62-66 0 36 22 62 62 66z"/><path d="M176 366c-12-60 8-94 26-108 18 34 8 82-26 108z"/><path d="M180 366c6-44 38-58 60-58-2 34-24 54-60 58z"/></g>
+<path d="M142 362h72l-10 58h-52z" fill="#0a1022"/>
+</svg>
